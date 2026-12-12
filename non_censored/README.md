@@ -22,17 +22,17 @@ Default generated outputs now go under `outputs/non_censored/`.
 ## Example commands
 
 ```bash
-cd /Users/kyoungeuihong/Desktop/csf_grf_new
+cd /path/to/nccsf
 python3 non_censored/run_variant_benchmark.py --suite basic12
 ```
 
 ```bash
-cd /Users/kyoungeuihong/Desktop/csf_grf_new
+cd /path/to/nccsf
 python3 non_censored/run_ablation_benchmark.py --suite basic12
 ```
 
 ```bash
-cd /Users/kyoungeuihong/Desktop/csf_grf_new
+cd /path/to/nccsf
 python3 non_censored/run_rcf_variant_benchmark.py --suite basic12
 ```
 
@@ -44,7 +44,7 @@ possible. The oracle and R baseline wrappers depend on the package helpers under
 reuse existing DGP oracle and R-runtime utilities.
 
 For direct use on a user-provided dataset, see
-[`docs/USING_FINAL_MODELS.md`](/Users/kyoungeuihong/Desktop/csf_grf_new/docs/USING_FINAL_MODELS.md).
+[`docs/USING_FINAL_MODELS.md`](../docs/USING_FINAL_MODELS.md).
 
 For canonical result locations and table-source mappings, see
-[`docs/FINAL_REPRODUCIBILITY_NOTE.md`](/Users/kyoungeuihong/Desktop/csf_grf_new/docs/FINAL_REPRODUCIBILITY_NOTE.md).
+[`docs/FINAL_REPRODUCIBILITY_NOTE.md`](../docs/FINAL_REPRODUCIBILITY_NOTE.md).
