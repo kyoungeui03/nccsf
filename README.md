@@ -168,4 +168,4 @@ tables. For exploratory reruns, write to `outputs/reruns/...`.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+GPL-3.0. `core/src` is derived from [grf](https://github.com/grf-labs/grf), which is GPL-3.0, so the whole repository is. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICE.md](THIRD_PARTY_NOTICE.md).
