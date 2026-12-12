@@ -5,7 +5,7 @@ Superseded, partial, smoke-test, and pre-refactor output folders were removed to
 confusing stale results with canonical experiment results.
 
 For the collaborator-facing mapping from paper tables to output files, see
-[`docs/FINAL_REPRODUCIBILITY_NOTE.md`](/Users/kyoungeuihong/Desktop/csf_grf_new/docs/FINAL_REPRODUCIBILITY_NOTE.md).
+[`docs/FINAL_REPRODUCIBILITY_NOTE.md`](../docs/FINAL_REPRODUCIBILITY_NOTE.md).
 
 ## Final paper results
 

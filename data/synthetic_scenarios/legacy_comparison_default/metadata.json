@@ -27,8 +27,8 @@
     "sigma_z": 0.8,
     "sigma_v": 0.8
   },
-  "observed_csv": "/Users/kyoungeuihong/Desktop/csf_grf_new/data/synthetic_scenarios/legacy_comparison_default/observed.csv",
-  "truth_csv": "/Users/kyoungeuihong/Desktop/csf_grf_new/data/synthetic_scenarios/legacy_comparison_default/truth.csv",
+  "observed_csv": "data/synthetic_scenarios/legacy_comparison_default/observed.csv",
+  "truth_csv": "data/synthetic_scenarios/legacy_comparison_default/truth.csv",
   "num_rows": 2000,
   "num_features": 5,
   "actual_censor_rate": 0.35

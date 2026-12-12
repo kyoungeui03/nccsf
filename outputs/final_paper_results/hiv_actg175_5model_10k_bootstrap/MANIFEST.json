@@ -1,7 +1,7 @@
 {
-  "canonical_output_dir": "/Users/kyoungeuihong/Desktop/csf_grf_new/outputs/final_paper_results/hiv_actg175_5model_10k_bootstrap",
-  "source_final_models_dir": "/Users/kyoungeuihong/Desktop/csf_grf_new/outputs/hiv_actg175_split_comparison_10k_bootstrap",
-  "source_rcsf_dir": "/Users/kyoungeuihong/Desktop/csf_grf_new/outputs/hiv_actg175_r_csf_split_comparison_10k_bootstrap_10k_rerun",
+  "canonical_output_dir": "outputs/final_paper_results/hiv_actg175_5model_10k_bootstrap",
+  "source_final_models_dir": "outputs/hiv_actg175_split_comparison_10k_bootstrap",
+  "source_rcsf_dir": "outputs/hiv_actg175_r_csf_split_comparison_10k_bootstrap_10k_rerun",
   "models": [
     "final_conditional_x14",
     "final_conditional_x12_w2_z2",
