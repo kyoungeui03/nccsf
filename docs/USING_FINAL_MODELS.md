@@ -234,7 +234,7 @@ from censored.naive_censored_baseline import NaiveEconmlXWZCensoredSurvivalFores
 ```
 
 Direct R baselines require `Rscript` and R `grf`; see
-[docs/R_BASELINE_SETUP.md](/Users/kyoungeuihong/Desktop/csf_grf_new/docs/R_BASELINE_SETUP.md).
+[docs/R_BASELINE_SETUP.md](R_BASELINE_SETUP.md).
 
 ## Suggested Output Layout for New Analyses
 
