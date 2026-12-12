@@ -165,3 +165,7 @@ tables. For exploratory reruns, write to `outputs/reruns/...`.
   note      = {arXiv:2608.19749}
 }
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
